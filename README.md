@@ -4,7 +4,7 @@
 
 使用 **Opus 5.6** 纯代码实时计算渲染的 3D WebGL 交互作品——鸟、车、水面反射与天空大气全部由着色器与代码实时生成，零外部模型、零贴图、零预录音频。
 
-- **在线体验**：https://pelican.jarvis11x.space
+- **在线体验**：https://jarvis-xy.github.io/pelican-bike/
 - **作者主页**：https://jarvis11x.space（[@jarvis11x](https://x.com/jarvis11x)）
 
 ## 怎么玩
